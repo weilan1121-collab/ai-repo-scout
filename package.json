@@ -1,0 +1,19 @@
+{
+  "name": "mimo-repo-scout",
+  "version": "1.0.0",
+  "description": "A lightweight Agent/AI CLI that scans a repository and writes a technical understanding report.",
+  "main": "src/cli.js",
+  "scripts": {
+    "start": "node src/cli.js --repo . --out reports/demo-report.md",
+    "test": "node --test tests/*.test.js"
+  },
+  "keywords": [
+    "agent",
+    "ai",
+    "repository-analysis",
+    "cli",
+    "mimo"
+  ],
+  "author": "",
+  "license": "MIT"
+}
